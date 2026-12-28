@@ -1,4 +1,4 @@
-# Estante — Partituras
+# Encore — Sheet Music
 
 Aplicação web instalável para consultar partituras PDF no Surface.
 
@@ -15,3 +15,4 @@ Os PDFs são guardados no armazenamento local do Surface. A publicação da apli
 ## Uso local
 
 No Windows, abre `abrir-estante.cmd`. O iniciador local serve a aplicação em `http://localhost:8765/`.
+
