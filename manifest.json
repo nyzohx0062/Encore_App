@@ -1,1 +1,1 @@
-{"name":"Encore — Sheet Music","short_name":"Encore","lang":"en","start_url":"./","display":"standalone","orientation":"portrait","background_color":"#101510","theme_color":"#101510"}
+{"name":"Encore — Sheet Music","short_name":"Encore","lang":"en","start_url":"./","display":"standalone","orientation":"portrait","background_color":"#101510","theme_color":"#101510","icons":[{"src":"./assets/encore-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"./assets/encore-512.png","sizes":"512x512","type":"image/png","purpose":"any"}]}
